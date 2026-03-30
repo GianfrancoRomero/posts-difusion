@@ -1,0 +1,28 @@
+{
+    "id": "2A85D476",
+    "path": "~/GitHub/polis-data/elecciones_2026/graficos.R",
+    "project_path": "graficos.R",
+    "type": "r_source",
+    "hash": "2982355786",
+    "contents": "",
+    "dirty": false,
+    "created": 1774567672678.0,
+    "source_on_save": false,
+    "relative_order": 2,
+    "properties": {
+        "tempName": "Untitled1",
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "216,7",
+        "scrollLine": "211",
+        "docOutlineVisible": "0"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1774844354,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1774844354846,
+    "read_only": false,
+    "read_only_alternatives": []
+}

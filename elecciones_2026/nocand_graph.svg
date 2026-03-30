@@ -1,0 +1,136 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' class='svglite' width='648.00pt' height='432.00pt' viewBox='0 0 648.00 432.00'>
+<defs>
+  <style type='text/css'><![CDATA[
+    .svglite line, .svglite polyline, .svglite polygon, .svglite path, .svglite rect, .svglite circle {
+      fill: none;
+      stroke: #000000;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-miterlimit: 10.00;
+    }
+    .svglite text {
+      white-space: pre;
+    }
+  ]]></style>
+</defs>
+<rect width='100%' height='100%' style='stroke: none; fill: #FFFFFF;'/>
+<defs>
+  <clipPath id='cpMC4wMHw2NDguMDB8MC4wMHw0MzIuMDA='>
+    <rect x='0.00' y='0.00' width='648.00' height='432.00' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMC4wMHw2NDguMDB8MC4wMHw0MzIuMDA=)'>
+<rect x='0.00' y='0.00' width='648.00' height='432.00' style='stroke-width: 1.07; stroke: #FFFFFF; fill: #FFFFFF;' />
+</g>
+<defs>
+  <clipPath id='cpMzMuMTR8NTEwLjUxfDM4Ljg1fDM3Ny4zNw=='>
+    <rect x='33.14' y='38.85' width='477.38' height='338.52' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMzMuMTR8NTEwLjUxfDM4Ljg1fDM3Ny4zNw==)'>
+<rect x='33.14' y='38.85' width='477.38' height='338.52' style='stroke-width: 1.07; stroke: none; fill: #FFFFFF;' />
+<polyline points='33.14,377.37 510.51,377.37 ' style='stroke-width: 1.07; stroke: #BEBEBE; stroke-dasharray: 5.69,5.69; stroke-linecap: butt;' />
+<polyline points='33.14,346.65 510.51,346.65 ' style='stroke-width: 1.07; stroke: #BEBEBE; stroke-dasharray: 5.69,5.69; stroke-linecap: butt;' />
+<polyline points='33.14,315.93 510.51,315.93 ' style='stroke-width: 1.07; stroke: #BEBEBE; stroke-dasharray: 5.69,5.69; stroke-linecap: butt;' />
+<polyline points='33.14,285.21 510.51,285.21 ' style='stroke-width: 1.07; stroke: #BEBEBE; stroke-dasharray: 5.69,5.69; stroke-linecap: butt;' />
+<polyline points='33.14,254.50 510.51,254.50 ' style='stroke-width: 1.07; stroke: #BEBEBE; stroke-dasharray: 5.69,5.69; stroke-linecap: butt;' />
+<polyline points='33.14,223.78 510.51,223.78 ' style='stroke-width: 1.07; stroke: #BEBEBE; stroke-dasharray: 5.69,5.69; stroke-linecap: butt;' />
+<polyline points='33.14,193.06 510.51,193.06 ' style='stroke-width: 1.07; stroke: #BEBEBE; stroke-dasharray: 5.69,5.69; stroke-linecap: butt;' />
+<polyline points='33.14,162.34 510.51,162.34 ' style='stroke-width: 1.07; stroke: #BEBEBE; stroke-dasharray: 5.69,5.69; stroke-linecap: butt;' />
+<polyline points='33.14,131.62 510.51,131.62 ' style='stroke-width: 1.07; stroke: #BEBEBE; stroke-dasharray: 5.69,5.69; stroke-linecap: butt;' />
+<polyline points='33.14,100.90 510.51,100.90 ' style='stroke-width: 1.07; stroke: #BEBEBE; stroke-dasharray: 5.69,5.69; stroke-linecap: butt;' />
+<polyline points='33.14,70.18 510.51,70.18 ' style='stroke-width: 1.07; stroke: #BEBEBE; stroke-dasharray: 5.69,5.69; stroke-linecap: butt;' />
+<polyline points='33.14,39.47 510.51,39.47 ' style='stroke-width: 1.07; stroke: #BEBEBE; stroke-dasharray: 5.69,5.69; stroke-linecap: butt;' />
+<polyline points='58.71,291.36 143.96,303.65 229.20,309.79 314.45,303.65 399.70,297.50 484.94,297.50 ' style='stroke-width: 3.20; stroke: #F8766D; stroke-linecap: butt;' />
+<polyline points='58.71,279.07 143.96,272.93 229.20,279.07 314.45,291.36 399.70,272.93 484.94,260.64 ' style='stroke-width: 3.20; stroke: #7CAE00; stroke-linecap: butt;' />
+<polyline points='58.71,193.06 143.96,162.34 229.20,205.35 314.45,223.78 399.70,199.20 484.94,211.49 ' style='stroke-width: 3.20; stroke: #00BFC4; stroke-linecap: butt;' />
+<polyline points='58.71,70.18 143.96,119.33 229.20,100.90 314.45,88.62 ' style='stroke-width: 3.20; stroke: #C77CFF; stroke-linecap: butt;' />
+<circle cx='229.20' cy='309.79' r='3.56' style='stroke-width: 0.71; stroke: #F8766D; fill: #F8766D;' />
+<circle cx='314.45' cy='303.65' r='3.56' style='stroke-width: 0.71; stroke: #F8766D; fill: #F8766D;' />
+<circle cx='399.70' cy='297.50' r='3.56' style='stroke-width: 0.71; stroke: #F8766D; fill: #F8766D;' />
+<circle cx='484.94' cy='297.50' r='3.56' style='stroke-width: 0.71; stroke: #F8766D; fill: #F8766D;' />
+<circle cx='143.96' cy='303.65' r='3.56' style='stroke-width: 0.71; stroke: #F8766D; fill: #F8766D;' />
+<circle cx='58.71' cy='291.36' r='3.56' style='stroke-width: 0.71; stroke: #F8766D; fill: #F8766D;' />
+<circle cx='229.20' cy='279.07' r='3.56' style='stroke-width: 0.71; stroke: #7CAE00; fill: #7CAE00;' />
+<circle cx='314.45' cy='291.36' r='3.56' style='stroke-width: 0.71; stroke: #7CAE00; fill: #7CAE00;' />
+<circle cx='399.70' cy='272.93' r='3.56' style='stroke-width: 0.71; stroke: #7CAE00; fill: #7CAE00;' />
+<circle cx='484.94' cy='260.64' r='3.56' style='stroke-width: 0.71; stroke: #7CAE00; fill: #7CAE00;' />
+<circle cx='143.96' cy='272.93' r='3.56' style='stroke-width: 0.71; stroke: #7CAE00; fill: #7CAE00;' />
+<circle cx='58.71' cy='279.07' r='3.56' style='stroke-width: 0.71; stroke: #7CAE00; fill: #7CAE00;' />
+<circle cx='229.20' cy='205.35' r='3.56' style='stroke-width: 0.71; stroke: #00BFC4; fill: #00BFC4;' />
+<circle cx='314.45' cy='223.78' r='3.56' style='stroke-width: 0.71; stroke: #00BFC4; fill: #00BFC4;' />
+<circle cx='399.70' cy='199.20' r='3.56' style='stroke-width: 0.71; stroke: #00BFC4; fill: #00BFC4;' />
+<circle cx='484.94' cy='211.49' r='3.56' style='stroke-width: 0.71; stroke: #00BFC4; fill: #00BFC4;' />
+<circle cx='143.96' cy='162.34' r='3.56' style='stroke-width: 0.71; stroke: #00BFC4; fill: #00BFC4;' />
+<circle cx='58.71' cy='193.06' r='3.56' style='stroke-width: 0.71; stroke: #00BFC4; fill: #00BFC4;' />
+<circle cx='229.20' cy='100.90' r='3.56' style='stroke-width: 0.71; stroke: #C77CFF; fill: #C77CFF;' />
+<circle cx='314.45' cy='88.62' r='3.56' style='stroke-width: 0.71; stroke: #C77CFF; fill: #C77CFF;' />
+<circle cx='143.96' cy='119.33' r='3.56' style='stroke-width: 0.71; stroke: #C77CFF; fill: #C77CFF;' />
+<circle cx='58.71' cy='70.18' r='3.56' style='stroke-width: 0.71; stroke: #C77CFF; fill: #C77CFF;' />
+</g>
+<g clip-path='url(#cpMC4wMHw2NDguMDB8MC4wMHw0MzIuMDA=)'>
+<polyline points='33.14,377.37 33.14,38.85 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
+<text x='28.21' y='380.52' text-anchor='end' style='font-size: 8.80px;fill: #4D4D4D; font-family: "Arial";' textLength='4.90px' lengthAdjust='spacingAndGlyphs'>0</text>
+<text x='28.21' y='349.80' text-anchor='end' style='font-size: 8.80px;fill: #4D4D4D; font-family: "Arial";' textLength='4.90px' lengthAdjust='spacingAndGlyphs'>5</text>
+<text x='28.21' y='319.08' text-anchor='end' style='font-size: 8.80px;fill: #4D4D4D; font-family: "Arial";' textLength='9.79px' lengthAdjust='spacingAndGlyphs'>10</text>
+<text x='28.21' y='288.36' text-anchor='end' style='font-size: 8.80px;fill: #4D4D4D; font-family: "Arial";' textLength='9.79px' lengthAdjust='spacingAndGlyphs'>15</text>
+<text x='28.21' y='257.65' text-anchor='end' style='font-size: 8.80px;fill: #4D4D4D; font-family: "Arial";' textLength='9.79px' lengthAdjust='spacingAndGlyphs'>20</text>
+<text x='28.21' y='226.93' text-anchor='end' style='font-size: 8.80px;fill: #4D4D4D; font-family: "Arial";' textLength='9.79px' lengthAdjust='spacingAndGlyphs'>25</text>
+<text x='28.21' y='196.21' text-anchor='end' style='font-size: 8.80px;fill: #4D4D4D; font-family: "Arial";' textLength='9.79px' lengthAdjust='spacingAndGlyphs'>30</text>
+<text x='28.21' y='165.49' text-anchor='end' style='font-size: 8.80px;fill: #4D4D4D; font-family: "Arial";' textLength='9.79px' lengthAdjust='spacingAndGlyphs'>35</text>
+<text x='28.21' y='134.77' text-anchor='end' style='font-size: 8.80px;fill: #4D4D4D; font-family: "Arial";' textLength='9.79px' lengthAdjust='spacingAndGlyphs'>40</text>
+<text x='28.21' y='104.05' text-anchor='end' style='font-size: 8.80px;fill: #4D4D4D; font-family: "Arial";' textLength='9.79px' lengthAdjust='spacingAndGlyphs'>45</text>
+<text x='28.21' y='73.33' text-anchor='end' style='font-size: 8.80px;fill: #4D4D4D; font-family: "Arial";' textLength='9.79px' lengthAdjust='spacingAndGlyphs'>50</text>
+<text x='28.21' y='42.62' text-anchor='end' style='font-size: 8.80px;fill: #4D4D4D; font-family: "Arial";' textLength='9.79px' lengthAdjust='spacingAndGlyphs'>55</text>
+<polyline points='30.40,377.37 33.14,377.37 ' style='stroke-width: 1.07; stroke: #333333; stroke-linecap: butt;' />
+<polyline points='30.40,346.65 33.14,346.65 ' style='stroke-width: 1.07; stroke: #333333; stroke-linecap: butt;' />
+<polyline points='30.40,315.93 33.14,315.93 ' style='stroke-width: 1.07; stroke: #333333; stroke-linecap: butt;' />
+<polyline points='30.40,285.21 33.14,285.21 ' style='stroke-width: 1.07; stroke: #333333; stroke-linecap: butt;' />
+<polyline points='30.40,254.50 33.14,254.50 ' style='stroke-width: 1.07; stroke: #333333; stroke-linecap: butt;' />
+<polyline points='30.40,223.78 33.14,223.78 ' style='stroke-width: 1.07; stroke: #333333; stroke-linecap: butt;' />
+<polyline points='30.40,193.06 33.14,193.06 ' style='stroke-width: 1.07; stroke: #333333; stroke-linecap: butt;' />
+<polyline points='30.40,162.34 33.14,162.34 ' style='stroke-width: 1.07; stroke: #333333; stroke-linecap: butt;' />
+<polyline points='30.40,131.62 33.14,131.62 ' style='stroke-width: 1.07; stroke: #333333; stroke-linecap: butt;' />
+<polyline points='30.40,100.90 33.14,100.90 ' style='stroke-width: 1.07; stroke: #333333; stroke-linecap: butt;' />
+<polyline points='30.40,70.18 33.14,70.18 ' style='stroke-width: 1.07; stroke: #333333; stroke-linecap: butt;' />
+<polyline points='30.40,39.47 33.14,39.47 ' style='stroke-width: 1.07; stroke: #333333; stroke-linecap: butt;' />
+<polyline points='33.14,377.37 510.51,377.37 ' style='stroke-width: 1.07; stroke-linecap: butt;' />
+<polyline points='58.71,380.11 58.71,377.37 ' style='stroke-width: 1.07; stroke: #333333; stroke-linecap: butt;' />
+<polyline points='143.96,380.11 143.96,377.37 ' style='stroke-width: 1.07; stroke: #333333; stroke-linecap: butt;' />
+<polyline points='229.20,380.11 229.20,377.37 ' style='stroke-width: 1.07; stroke: #333333; stroke-linecap: butt;' />
+<polyline points='314.45,380.11 314.45,377.37 ' style='stroke-width: 1.07; stroke: #333333; stroke-linecap: butt;' />
+<polyline points='399.70,380.11 399.70,377.37 ' style='stroke-width: 1.07; stroke: #333333; stroke-linecap: butt;' />
+<polyline points='484.94,380.11 484.94,377.37 ' style='stroke-width: 1.07; stroke: #333333; stroke-linecap: butt;' />
+<text x='58.71' y='388.60' text-anchor='middle' style='font-size: 8.80px;fill: #4D4D4D; font-family: "Arial";' textLength='31.31px' lengthAdjust='spacingAndGlyphs'>Octubre</text>
+<text x='143.96' y='388.60' text-anchor='middle' style='font-size: 8.80px;fill: #4D4D4D; font-family: "Arial";' textLength='42.54px' lengthAdjust='spacingAndGlyphs'>Noviembre</text>
+<text x='229.20' y='388.60' text-anchor='middle' style='font-size: 8.80px;fill: #4D4D4D; font-family: "Arial";' textLength='39.60px' lengthAdjust='spacingAndGlyphs'>Diciembre</text>
+<text x='314.45' y='388.60' text-anchor='middle' style='font-size: 8.80px;fill: #4D4D4D; font-family: "Arial";' textLength='23.49px' lengthAdjust='spacingAndGlyphs'>Enero</text>
+<text x='399.70' y='388.60' text-anchor='middle' style='font-size: 8.80px;fill: #4D4D4D; font-family: "Arial";' textLength='30.82px' lengthAdjust='spacingAndGlyphs'>Febrero</text>
+<text x='484.94' y='388.60' text-anchor='middle' style='font-size: 8.80px;fill: #4D4D4D; font-family: "Arial";' textLength='24.45px' lengthAdjust='spacingAndGlyphs'>Marzo</text>
+<text x='271.83' y='401.07' text-anchor='middle' style='font-size: 11.00px; font-family: "Arial";' textLength='32.41px' lengthAdjust='spacingAndGlyphs'>Meses</text>
+<text transform='translate(13.36,208.11) rotate(-90)' text-anchor='middle' style='font-size: 11.00px; font-family: "Arial";' textLength='90.55px' lengthAdjust='spacingAndGlyphs'>% de encuestados</text>
+<rect x='521.47' y='160.23' width='121.05' height='95.75' style='stroke-width: 1.07; stroke: none; fill: #FFFFFF;' />
+<text x='526.95' y='174.75' style='font-size: 11.00px; font-family: "Arial";' textLength='110.09px' lengthAdjust='spacingAndGlyphs'>Elecciones Generales:</text>
+<rect x='526.95' y='181.39' width='17.28' height='17.28' style='stroke-width: 1.07; stroke: none; fill: #FFFFFF;' />
+<line x1='528.68' y1='190.03' x2='542.51' y2='190.03' style='stroke-width: 3.20; stroke: #F8766D; stroke-linecap: butt;' />
+<circle cx='535.59' cy='190.03' r='3.56' style='stroke-width: 0.71; stroke: #F8766D; fill: #F8766D;' />
+<rect x='526.95' y='198.67' width='17.28' height='17.28' style='stroke-width: 1.07; stroke: none; fill: #FFFFFF;' />
+<line x1='528.68' y1='207.31' x2='542.51' y2='207.31' style='stroke-width: 3.20; stroke: #7CAE00; stroke-linecap: butt;' />
+<circle cx='535.59' cy='207.31' r='3.56' style='stroke-width: 0.71; stroke: #7CAE00; fill: #7CAE00;' />
+<rect x='526.95' y='215.95' width='17.28' height='17.28' style='stroke-width: 1.07; stroke: none; fill: #FFFFFF;' />
+<line x1='528.68' y1='224.59' x2='542.51' y2='224.59' style='stroke-width: 3.20; stroke: #00BFC4; stroke-linecap: butt;' />
+<circle cx='535.59' cy='224.59' r='3.56' style='stroke-width: 0.71; stroke: #00BFC4; fill: #00BFC4;' />
+<rect x='526.95' y='233.23' width='17.28' height='17.28' style='stroke-width: 1.07; stroke: none; fill: #FFFFFF;' />
+<line x1='528.68' y1='241.87' x2='542.51' y2='241.87' style='stroke-width: 3.20; stroke: #C77CFF; stroke-linecap: butt;' />
+<circle cx='535.59' cy='241.87' r='3.56' style='stroke-width: 0.71; stroke: #C77CFF; fill: #C77CFF;' />
+<text x='549.71' y='193.18' style='font-size: 8.80px; font-family: "Arial";' textLength='54.63px' lengthAdjust='spacingAndGlyphs'>Elección 2011</text>
+<text x='549.71' y='210.46' style='font-size: 8.80px; font-family: "Arial";' textLength='55.29px' lengthAdjust='spacingAndGlyphs'>Elección 2016</text>
+<text x='549.71' y='227.74' style='font-size: 8.80px; font-family: "Arial";' textLength='55.29px' lengthAdjust='spacingAndGlyphs'>Elección 2021</text>
+<text x='549.71' y='245.02' style='font-size: 8.80px; font-family: "Arial";' textLength='55.29px' lengthAdjust='spacingAndGlyphs'>Elección 2026</text>
+<text x='33.14' y='31.05' style='font-size: 11.00px; font-family: "Arial";' textLength='364.29px' lengthAdjust='spacingAndGlyphs'>Porcentaje de encuestados que responden "Blanco/viciado" o "No precisa"</text>
+<text x='33.14' y='14.93' style='font-size: 13.20px; font-family: "Arial";' textLength='430.45px' lengthAdjust='spacingAndGlyphs'>Encuestados sin un candidato definido en los meses previos a la elección</text>
+<text x='33.14' y='415.17' style='font-size: 8.80px; font-family: "Arial";' textLength='422.30px' lengthAdjust='spacingAndGlyphs'>Fuente: Ipsos (2010, 2011, 2015a, 2015b, 2015c, 2016a, 2016b, 2016c, 2021a, 2021b, 2025a, 2025b, 2026)</text>
+<text x='33.14' y='424.67' style='font-size: 8.80px; font-family: "Arial";' textLength='187.01px' lengthAdjust='spacingAndGlyphs'>Elaboración: Gianfranco Romero (@gfco_rome)</text>
+</g>
+</svg>
